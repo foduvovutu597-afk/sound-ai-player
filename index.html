@@ -8,7 +8,7 @@
 button{background:#2a2040;color:#fff;border:0;border-radius:50%;width:56px;height:56px;font-size:1.3rem;cursor:pointer}button.p{width:68px;height:68px;background:#7c4dff}
 ul{list-style:none;padding:0 0 24px;margin:6px 0 0;flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}li{display:flex;align-items:center;gap:12px;padding:8px;border-radius:10px;cursor:pointer}li:hover{background:#ffffff10}li.a{background:#7c4dff40}
 li span.n{flex:1}.st,.dot{background:none;width:44px;height:44px;flex:none;font-size:1.1rem;border-radius:50%;padding:0}.st{color:#666}.st.on{color:#ffd54f}.dot::after{content:'';display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid #666}.dot.m1::after{background:#4caf50;border-color:#4caf50}.dot.m2::after{background:#ffc107;border-color:#ffc107}.dot.m3::after{background:#f44336;border-color:#f44336}
-.f{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0}.f::-webkit-scrollbar{display:none}.f .ch{flex:none;white-space:nowrap}.ch{width:auto;height:32px;border-radius:16px;padding:0 12px;font-size:.9rem}.ch.on{background:#7c4dff}.ch i{display:inline-block;width:12px;height:12px;border-radius:50%}
+.f{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0}.f::-webkit-scrollbar{display:none}#sortOrder{color:#fff;background:#2a2040;border:0;color-scheme:dark}.f .ch{flex:none;white-space:nowrap}.ch{width:auto;height:32px;border-radius:16px;padding:0 12px;font-size:.9rem}.ch.on{background:#7c4dff}.ch i{display:inline-block;width:12px;height:12px;border-radius:50%}
 li a.dl{color:#b388ff;text-decoration:none;width:44px;height:44px;line-height:44px;text-align:center;font-size:1.3rem;flex:none}
 li{gap:4px}li span.n{min-width:0;overflow:hidden;text-overflow:ellipsis}.ch{height:36px;border-radius:18px;padding:0 12px;font-size:.85rem}.ch i{width:14px;height:14px;vertical-align:middle}.ed{background:none;width:36px;height:36px;font-size:1rem;flex:none;display:none}body.owner .ed{display:inline-block}
 #ios{display:none;background:#1e1530;border-radius:12px;padding:8px;margin-top:8px}#ios a{display:block;padding:14px;color:#fff;background:#2a2040;border-radius:10px;margin:6px 0;text-decoration:none}
@@ -34,7 +34,7 @@ button{-webkit-tap-highlight-color:transparent}button:focus{outline:none}button:
 <div class="c"><button id="prev" title="Предыдущий"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zM9.5 12 18 6v12z"/></svg></button><button class="p" id="play" title="Играть"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><button id="next" title="Следующий"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 6h2v12h-2zM6 6l8.5 6L6 18z"/></svg></button></div></div>
 <img class="big" id="big" src="default.jpg" alt=""></div>
 <div class="bar" id="bar"><div class="fill" id="fill"></div></div><div class="t"><span id="cur">0:00</span><span id="dur">0:00</span></div>
-<div class="f" id="chips"><button class="ch ic" id="offsel" title="Сохранить подборку в телефон" aria-label="Сохранить подборку в телефон"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 6.5v7M9 10.5l3 3 3-3M9.5 17.5h5"/></svg></button><button class="ch ic" id="inst" title="Установить приложение" aria-label="Установить приложение" style="display:none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11M7.5 9.5 12 14l4.5-4.5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></button><button class="ch ic" id="cont" title="Связь" aria-label="Связь"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg></button><span id="gen" style="display:contents"></span><button class="ch ic" id="zip" title="Скачать выбранное" aria-label="Скачать выбранное"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 4h2v9l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13zM5 18h14v2H5z"/></svg></button></div><div id="ios"></div></div>
+<div class="f" id="chips"><button class="ch ic" id="offsel" title="Сохранить подборку в телефон" aria-label="Сохранить подборку в телефон"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 6.5v7M9 10.5l3 3 3-3M9.5 17.5h5"/></svg></button><button class="ch ic" id="inst" title="Установить приложение" aria-label="Установить приложение" style="display:none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11M7.5 9.5 12 14l4.5-4.5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></button><button class="ch ic" id="cont" title="Связь" aria-label="Связь"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg></button><select class="ch" id="sortOrder" aria-label="Сортировка треков" title="Сортировка треков"><option value="newest">Сначала новые</option><option value="oldest">Сначала старые</option><option value="name">По названию</option></select><span id="gen" style="display:contents"></span><button class="ch ic" id="zip" title="Скачать выбранное" aria-label="Скачать выбранное"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 4h2v9l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13zM5 18h14v2H5z"/></svg></button></div><div id="ios"></div></div>
 <ul id="list"></ul></div>
 <div id="toast" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#7c4dff;padding:12px 18px;border-radius:22px;opacity:0;transition:opacity .3s;pointer-events:none">.</div><audio id="au" preload="metadata"></audio>
 <script src="https://cdn.jsdelivr.net/npm/jsmediatags@3.9.7/dist/jsmediatags.min.js"></script>
@@ -44,10 +44,33 @@ const REPO='foduvovutu597-afk/sound-ai-player',DEF='default.jpg',DT='default_500
 const PLAY='<svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',PAUSE='<svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>',DLI='<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 4h2v9l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13zM5 18h14v2H5z"/></svg>';
 const au=document.getElementById('au'),$=i=>document.getElementById(i);let T=[],i=0;
 const base=n=>n.replace(/\.[^.]+$/,''),enc=p=>p.split('/').map(encodeURIComponent).join('/');
+async function addedOnGitHub(file){
+ const url=new URL('https://api.github.com/repos/'+REPO+'/commits');
+ url.search=new URLSearchParams({sha:'main',path:file,per_page:'1'});
+ const options={headers:TK()?{Authorization:'Bearer '+TK()}:{}};
+ let response=await fetch(url,options);
+ if(!response.ok)throw Error(response.status);
+ const last=(response.headers.get('Link')||'').split(',').find(link=>link.includes('rel="last"'));
+ if(last){
+  const page=new URL(last.match(/<([^>]+)>/)[1]).searchParams.get('page');
+  url.searchParams.set('page',page);
+  response=await fetch(url,options);
+  if(!response.ok)throw Error(response.status);
+ }
+ const [first]=await response.json();
+ return first?Date.parse(first.commit.committer.date)/1000:null;
+}
 async function viaApi(){const r=await fetch(`https://api.github.com/repos/${REPO}/git/trees/main?recursive=1&t=${Date.now()}`,{cache:'no-store',headers:TK()?{Authorization:'Bearer '+TK()}:{}});if(!r.ok)throw 0;
  const tr=(await r.json()).tree.filter(x=>x.type==='blob'),m={};tr.filter(x=>I.test(x.path)&&/^(covers|audio)\//.test(x.path)).forEach(x=>m[base(x.path.split('/').pop())]??=x.path);
  const L=tr.filter(x=>/^audio\//.test(x.path)&&A.test(x.path)).map(x=>{const p=x.path.split('/'),n=p.pop();return{sha:x.sha,file:x.path,title:base(n).replace(/_/g,' '),genre:p.length>1?p[1]:'',cover:m[base(n)]||null}});
- if(!L.length)throw 0;return L.sort((a,b)=>a.file.localeCompare(b.file,'ru'))}
+ if(!L.length)throw 0;
+ const known=new Map(T.map(t=>[t.file,t.addedAt]));
+ let lookup=true;
+ for(const t of L){
+  t.addedAt=known.get(t.file);
+  if(!t.addedAt&&lookup)try{t.addedAt=await addedOnGitHub(t.file)}catch(e){lookup=false}
+ }
+ return L}
 async function getJson(){const r=await fetch('tracks.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;return r.json()}
 function setT(N){const cur=T[i]&&T[i].file,old=new Set(T.map(t=>t.file)),add=N.filter(t=>!old.has(t.file)).length;
  N.forEach(t=>{const o=T.find(x=>x.file===t.file);if(o&&o.art)t.art=o.art});T=typeof order==='function'?order(N):N;const k=T.findIndex(t=>t.file===cur);i=k<0?0:k;genres();render();return add}
@@ -99,7 +122,22 @@ $('play').onclick=()=>au.paused?au.play():au.pause();au.onplay=()=>$('play').inn
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('button');if(b)setTimeout(()=>b.blur(),0)});
 // Перемешивание: список на экране перемешивается, воспроизведение идёт по нему; выкл — исходный порядок
 let SH=localStorage.getItem('rgsound_shuffle')==='1',RK={};
-function order(N){if(!SH)return N.slice().sort((a,b)=>a.file.localeCompare(b.file,'ru'));N.forEach(t=>RK[t.file]??=Math.random());return N.slice().sort((a,b)=>RK[a.file]-RK[b.file])}
+const sortSelect=$('sortOrder');
+sortSelect.value=localStorage.getItem('rgsound_sort')||'newest';
+if(!sortSelect.value)sortSelect.value='newest';
+function compareTracks(a,b){
+ const mode=sortSelect.value;
+ if(mode!=='name'){
+  if(Boolean(a.addedAt)!==Boolean(b.addedAt))return a.addedAt?-1:1;
+  if(a.addedAt&&a.addedAt!==b.addedAt)return mode==='oldest'?a.addedAt-b.addedAt:b.addedAt-a.addedAt;
+ }
+ return a.title.localeCompare(b.title,'ru')||a.file.localeCompare(b.file,'ru');
+}
+sortSelect.onchange=()=>{
+ localStorage.setItem('rgsound_sort',sortSelect.value);
+ SH=false;localStorage.setItem('rgsound_shuffle','0');shUI();setT(T);
+};
+function order(N){if(!SH)return N.slice().sort(compareTracks);N.forEach(t=>RK[t.file]??=Math.random());return N.slice().sort((a,b)=>RK[a.file]-RK[b.file])}
 function shUI(){const b=$('shf');b.classList.toggle('on',SH);b.setAttribute('aria-pressed',SH)}shUI();
 $('shf').onclick=()=>{SH=!SH;localStorage.setItem('rgsound_shuffle',SH?'1':'0');shUI();if(SH)RK={};const cur=T[i]&&T[i].file;T=order(T);const k=T.findIndex(t=>t.file===cur);i=k<0?0:k;render();filt();mark();toast(SH?'Перемешано':'Обычный порядок')};
 let REP1=localStorage.getItem('rgsound_repeat')==='1';
@@ -163,11 +201,13 @@ document.addEventListener('click',e=>{if(e.target.id==='pm'){e.target.closest('d
  if(await setPin(tok)){unlock(tok);toast('Режим владельца включён')}})();
 async function gh(p,o={}){const r=await fetch('https://api.github.com/repos/'+REPO+p,{...o,headers:{Authorization:'Bearer '+TK(),Accept:'application/vnd.github+json'},cache:'no-store'});
  if(!r.ok)throw new Error(r.status+' '+(await r.text()).slice(0,120));return r.json()}
-async function commit(changes,msg){ // changes: [{path, sha|null}] ; then tracks.json regenerated
+async function commit(changes,msg,renamed){ // changes: [{path, sha|null}] ; then tracks.json regenerated
  const ref=await gh('/git/ref/heads/main'),c=await gh('/git/commits/'+ref.object.sha),tr=(await gh(`/git/trees/${c.tree.sha}?recursive=1`)).tree;
  const blobs=new Map(tr.filter(x=>x.type==='blob').map(x=>[x.path,x.sha]));changes.forEach(ch=>ch.sha?blobs.set(ch.path,ch.sha):blobs.delete(ch.path));
  const paths=[...blobs.keys()],m={};paths.filter(p=>I.test(p)&&/^(covers|audio)\//.test(p)).forEach(p=>m[base(p.split('/').pop())]??=p);
- const list=paths.filter(p=>/^audio\//.test(p)&&A.test(p)).sort((a,b)=>a.localeCompare(b,'ru')).map(p=>{const q=p.split('/'),n=q.pop();return{file:p,title:base(n).replace(/_/g,' '),genre:q.length>1?q[1]:'',cover:m[base(n)]||null}});
+ const dates=new Map(T.map(t=>[t.file,t.addedAt]));
+ if(renamed)dates.set(renamed.to,dates.get(renamed.from));
+ const list=paths.filter(p=>/^audio\//.test(p)&&A.test(p)).sort((a,b)=>a.localeCompare(b,'ru')).map(p=>{const q=p.split('/'),n=q.pop();return{file:p,addedAt:dates.get(p)||null,title:base(n).replace(/_/g,' '),genre:q.length>1?q[1]:'',cover:m[base(n)]||null}});
  const tree=changes.map(ch=>({path:ch.path,mode:'100644',type:'blob',sha:ch.sha})).concat([{path:'tracks.json',mode:'100644',type:'blob',content:JSON.stringify(list,null,1)}]);
  const nt=await gh('/git/trees',{method:'POST',body:JSON.stringify({base_tree:c.tree.sha,tree})});
  const nc=await gh('/git/commits',{method:'POST',body:JSON.stringify({message:msg,tree:nt.sha,parents:[c.sha]})});
@@ -178,7 +218,7 @@ async function renameT(t){const old=base(t.file.split('/').pop()),n=prompt('Но
   const ch=[{path:dir+nn+ext,sha:t.sha||await shaOf(t.file)},{path:t.file,sha:null}];
   if(t.cover&&base(t.cover.split('/').pop())===old){const cd=t.cover.slice(0,t.cover.lastIndexOf('/')+1),ce=t.cover.slice(t.cover.lastIndexOf('.'));ch.push({path:cd+nn+ce,sha:await shaOf(t.cover)},{path:t.cover,sha:null})}
   for(const k of['fav','mark'])if(S[k][t.file]){S[k][dir+nn+ext]=S[k][t.file];delete S[k][t.file]}save();
-  const L=await commit(ch,'Rename '+old+' → '+nn);offDel(t.file);const cur=T[i]&&T[i].file===t.file;setT(L);if(cur){const k=T.findIndex(x=>x.file===dir+nn+ext);if(k>=0){i=k;show();mark()}}toast('Переименовано. На сайте через 1–2 мин')}catch(e){alert('Ошибка: '+e.message)}}
+  const L=await commit(ch,'Rename '+old+' → '+nn,{from:t.file,to:dir+nn+ext});offDel(t.file);const cur=T[i]&&T[i].file===t.file;setT(L);if(cur){const k=T.findIndex(x=>x.file===dir+nn+ext);if(k>=0){i=k;show();mark()}}toast('Переименовано. На сайте через 1–2 мин')}catch(e){alert('Ошибка: '+e.message)}}
 function jpeg500(bl){return new Promise((res,rej)=>{const im=new Image();im.onload=()=>{const k=Math.min(1,500/Math.max(im.width,im.height)),c=document.createElement('canvas');
  c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(im.src);c.toBlob(b=>b?res(b):rej(),'image/jpeg',.85)};im.onerror=rej;im.src=URL.createObjectURL(bl)})}
 const b64blob=bl=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result.split(',')[1]);f.readAsDataURL(bl)});
